@@ -9,7 +9,7 @@ const MovieList = ({ movies }) => {
           <MovieCard key={index} movie={movie} />
         ))
       ) : (
-        <p>Aucun film trouvé 🎞️</p>
+        <p>Aucun film trouvé </p>
       )}
     </div>
   );
